@@ -1,6 +1,6 @@
 # Ray Hobbs
 
-**Data Science Graduate | Aspiring Data Scientist | Machine Learning, Model Validation & Data Visualization | Python, R & SQL**
+**Data Science Graduate | Aspiring Data Scientist | Machine Learning & Data Visualization | Python, R & SQL**
 
 I am a data science graduate, former high school math teacher, and growing data professional focused on portfolio-driven data science projects. My work emphasizes machine learning, realistic model validation, data visualization, Power BI dashboards, and turning messy real-world data into clear, decision-ready insights.
 
