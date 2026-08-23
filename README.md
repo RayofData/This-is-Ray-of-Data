@@ -1,115 +1,94 @@
 # Ray Hobbs
 
-**Data Science Graduate | Aspiring Data Scientist | Machine Learning & Data Visualization | Python, R & SQL**
+**Data Science Graduate | Machine Learning & Applied Data Science | Python, R, Streamlit & Power BI**
 
-I am a data science graduate, former high school math teacher, and growing data professional focused on portfolio-driven data science projects. My work emphasizes machine learning, realistic model validation, data visualization, Power BI dashboards, and turning messy real-world data into clear, decision-ready insights.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python\&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r\&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit\&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi\&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn\&logoColor=white)
 
-I work primarily in **Python**, **R**, and **SQL**, with hands-on experience in classification modeling, exploratory data analysis, feature engineering, threshold tuning, and dashboard development. My teaching background helps me explain technical ideas clearly, but my main focus is building practical projects that demonstrate strong analytical thinking and end-to-end workflow skills.
+I am a data science graduate focused on **machine learning and applied data science**. I build portfolio projects that move from messy real-world data through cleaning, feature engineering, model validation, visualization, and deployed applications.
 
----
+My recent work includes geospatial Streamlit development, ETL workflows, REST API integration, healthcare modeling, and Power BI dashboards. I am especially interested in building reliable predictive models and turning technical results into practical, understandable tools and insights. My earlier background teaching high school mathematics also strengthened my ability to communicate technical ideas clearly.
 
 ## Portfolio Links
 
 * **Reflection Blog:** [A Ray of Data](https://arayofdata.blogspot.com)
 * **LinkedIn:** [linkedin.com/in/ray-hobbs](https://www.linkedin.com/in/ray-hobbs/)
-* **GitHub:** [github.com/RayofData](https://github.com/RayofData)
-* **Project demos:** [YouTube @RayofData](https://www.youtube.com/@RayofData)
+* **Project Demos:** [YouTube @RayofData](https://www.youtube.com/@RayofData)
 
 ---
 
 ## Selected Projects
 
-### COVID-19 Risk Prediction Capstone | R [Repo](https://github.com/RayofData/COVID-19)
+### 1. What’s UP Outdoors | Python · Streamlit · Geospatial
 
-Analyzed Mexico’s government COVID-19 surveillance data to study severe outcome risk across demographic groups and pre-existing conditions.
+[Repository](https://github.com/RayofData/Whats_UP_Outdoors) | [Live Streamlit App](https://whatsupoutdoors-c5jtsxgkfmw9qkuhrnerhq.streamlit.app/)
 
-**Project reflection:** [Reflecting on My Capstone](https://arayofdata.blogspot.com/2026/06/reflecting-on-my-capstone-lessons-from.html)
+Built and deployed a geospatial Streamlit application for discovering hiking trails across Michigan’s Upper Peninsula and exploring nearby iNaturalist observations. The project combines Michigan DNR trail data, recent and historical observation data, modular Python application logic, ETL workflows, REST API integration, interactive Folium maps, and optional Google Gemini trail summaries.
 
-**Methods used:**
-
-* Logistic regression
-* Random forest
-* Association rule mining
-* Exploratory data analysis
-* Class imbalance handling
-* ROC/AUC evaluation
-
-**Key focus:** Compared interpretable and nonlinear models for predicting adverse outcomes such as ICU admission, intubation, or death. This project strengthened my interest in predictive modeling, model validation, and communicating results from complex real-world health data.
+**Focus:** Streamlit application development, GeoPandas, ETL/data pipelines, REST APIs, Folium, session-based application state, and Streamlit Community Cloud deployment.
 
 ---
 
-### Great British Bake Off Power BI Dashboard | Power BI [Repo](https://github.com/RayofData/The-Great-British-Bake-Off-Dashboard)
+### 2. Great British Bake Off Power BI Dashboard | Power BI
 
-Built an interactive Power BI dashboard exploring *The Great British Bake Off* Seasons 1-14 through baker outcomes, episode themes, ratings, sample viewership, demographics, and Paul Hollywood handshakes.
+[Repository](https://github.com/RayofData/The-Great-British-Bake-Off-Dashboard)
 
-**Project reflection:** [Star Bakers, Handshakes, and Dashboards](https://arayofdata.blogspot.com/2026/06/star-bakers-handshakes-and-dashboards.html)
+Built a multi-page interactive Power BI dashboard exploring *The Great British Bake Off* Seasons 1–14 through baker outcomes, episode themes, ratings, sample viewership, demographics, and Paul Hollywood handshakes.
 
-**Methods used:**
-
-* Power BI dashboard design
-* Power Query data cleaning and transformation
-* DAX measures and calculated columns
-* Data modeling and relationship design
-* Drillthrough navigation
-* Bookmarks and reset buttons
-* Interactive slicers and report navigation
-* Data storytelling and dashboard documentation
-
-**Key focus:** Created a polished, multi-page dashboard designed for interactive exploration, fan-focused questions, and analytical storytelling. This project helped me strengthen my Power BI, DAX, Power Query, and dashboard communication skills.
+**Focus:** Power Query, DAX, data modeling, drillthrough navigation, bookmarks, interactive reporting, and analytical storytelling.
 
 ---
 
-### Weather2Go Driving Risk Model | Python [Repo](https://github.com/RayofData/Weather2Go2)
+### 3. COVID-19 Risk Prediction Capstone | R · Machine Learning
 
-Developed a random forest classification model to predict driving risk using accident, weather, and live API data across Michigan cities.
+[Repository](https://github.com/RayofData/COVID-19)
 
-**Highlights:**
+Analyzed Mexico’s government COVID-19 surveillance data to study severe-outcome risk across demographic groups and pre-existing conditions using logistic regression, random forest, association rule mining, and exploratory analysis.
 
-* Built a classification model using weather-related features
-* Identified and corrected data leakage
-* Improved test accuracy from 66% to 85%
-* Practiced model validation and feature review
-
-**Key focus:** Strengthened my understanding of realistic validation, leakage prevention, and model performance review in a time-limited project environment.
+**Focus:** Predictive modeling, class imbalance, model comparison, ROC/AUC evaluation, and communication of complex healthcare data.
 
 ---
 
-### FEMA Flood Insurance Analysis | Python [Repo](https://github.com/RayofData/FEMA_NFIP_Flood_Policies_Project)
+### 4. Weather2Go Driving Risk Model | Python · Machine Learning
 
-Analyzed large National Flood Insurance Program datasets to explore insurance premium trends and state-level differences.
+[Repository](https://github.com/RayofData/Weather2Go2)
 
-**Methods used:**
+Developed a random forest classification model for driving risk using accident, weather, and live API data across Michigan cities. During development, I identified and corrected data leakage and improved test accuracy from 66% to 85%.
 
-* Data cleaning
-* Feature engineering
-* Exploratory data analysis
-* Statistical comparison across states
-* Visualization of insurance trends
-* Random forest
-
-**Key focus:** Worked with large public data to explore insurance-related patterns, clean messy records, and communicate trends through analysis and visuals.
+**Focus:** Classification modeling, leakage prevention, validation, weather API integration, and model performance review. This project is also the foundation for a planned Streamlit rebuild with an improved application and modeling workflow.
 
 ---
 
-## Currently Working On
+### 5. 30-Day Hospital Readmission Analysis | Python · Machine Learning
 
-### 30-Day Hospital Readmission Analysis | Machine Learning [Repo](https://github.com/RayofData/30-Day-Hospital-Readmission-Analysis)
+[Repository](https://github.com/RayofData/30-Day-Hospital-Readmission-Analysis)
 
-I am currently working on a machine learning project using the UCI diabetes hospital readmission dataset. The goal is to predict whether a diabetes patient is readmitted to the hospital within 30 days while practicing a full data science workflow.
+Healthcare machine learning project using the UCI diabetes hospital readmission dataset to study whether a patient will be readmitted within 30 days. I am returning to the project with more experience in reusable pipelines, modular Python files, and end-to-end project organization.
 
-**Planned workflow:**
+**Focus:** Healthcare classification, preprocessing, feature engineering, model comparison, evaluation, reproducibility, and maintainable ML workflows.
 
-* Literature review
-* Data cleaning and preparation
-* Exploratory data analysis
-* Feature engineering
-* Classification modeling
-* Model comparison
-* Evaluation using accuracy, precision, recall, F1-score, and ROC-AUC
-* Final reporting and project documentation
-* Video presentation
+---
 
-**Key focus:** Building a healthcare-focused machine learning project that emphasizes research context, careful preprocessing, model evaluation, and clear communication.
+## Current Development Focus
+
+### Weather2Go Streamlit Rebuild
+
+Revisiting Weather2Go to improve both the application and the model. The next version is planned as a new repository and will apply the Streamlit, API-integration, modular application, and deployment experience gained from What’s UP Outdoors.
+
+### 30-Day Hospital Readmission Revisit
+
+Returning to the hospital readmission project with a stronger project structure, reusable preprocessing and modeling pipelines, modular `.py` files, and a more maintainable machine learning workflow.
+
+---
+
+## Other Notable Projects
+
+* **[FEMA Flood Insurance Analysis](https://github.com/RayofData/FEMA_NFIP_Flood_Policies_Project):** Explored large National Flood Insurance Program datasets using data cleaning, feature engineering, visualization, statistical comparisons, and random forest modeling.
+* **[Breast Cancer Applied Analytics](https://github.com/RayofData/Breast-Cancer-Applied-Analytics):** Applied analytics project focused on exploring and modeling breast cancer data using reproducible analytical workflows.
+* **[AI Use Disclosure Framework](https://github.com/RayofData/AI_USE_DISCLOSURE):** A reusable framework for documenting how AI contributes to planning, generation, editing, debugging, and verification in portfolio and software projects.
 
 ---
 
@@ -122,37 +101,30 @@ I am currently working on a machine learning project using the UCI diabetes hosp
 * SQL
 * SAS
 
-### Python
+### Machine Learning & Analytics
 
-* pandas
-* NumPy
-* scikit-learn
-* matplotlib
-* Jupyter Notebook
-
-### R
-
-* tidyverse
-* caret
-* R Markdown
-* ggplot2
-
-### Machine Learning and Analytics
-
-* Logistic regression
-* Random forests
-* Naïve Bayes
-* KNN
-* Decision trees
-* Clustering
-* PCA
-* ROC/AUC evaluation
+* Classification modeling and model comparison
+* Feature engineering and preprocessing
+* Model validation and leakage prevention
+* Class imbalance handling
 * Threshold tuning
-* Model validation
-* Feature engineering
+* ROC/AUC, precision, recall, F1-score, and accuracy evaluation
 * Exploratory data analysis
 
-### Data Visualization and BI
+### Python, Data Applications & Geospatial
+
+* pandas and NumPy
+* scikit-learn
+* Streamlit
+* GeoPandas
+* Folium
+* matplotlib
+* REST APIs and `requests`
+* ETL workflows
+* Modular Python application development
+* Streamlit Community Cloud deployment
+
+### Data Visualization & BI
 
 * Power BI
 * Power Query
@@ -160,38 +132,20 @@ I am currently working on a machine learning project using the UCI diabetes hosp
 * Dashboard design
 * Data storytelling
 * Interactive reporting
+* ggplot2
 
-### Tools
+### Tools & Workflow
 
-* Git
-* GitHub
+* Git and GitHub
 * VS Code
-* RStudio
 * Jupyter Notebook
-
----
-
-## Current Focus
-
-* Strengthening machine learning fundamentals in Python
-* Building portfolio projects using SQL, time series, and data visualization
-* Practicing end-to-end workflows from research question to final model evaluation
-* Improving Power BI dashboard design, DAX, and data storytelling
-* Documenting projects through GitHub READMEs, supporting documentation, and blog reflections
+* RStudio
+* Reproducible project documentation
 
 ---
 
 ## Career Interests
 
-I am seeking entry-level opportunities in:
+I am seeking **entry-level data scientist and broader data roles** where I can apply machine learning, predictive modeling, validation, visualization, and practical data application development.
 
-* Data Science
-* Predictive Modeling
-* Machine Learning
-* Data Analytics
-* Business Intelligence
-* Insurance and risk modeling
-* Healthcare analytics
-* Education technology
-
-I am especially interested in roles where I can combine modeling, validation, visualization, and communication to help turn complex data into practical insights.
+I am particularly interested in healthcare, insurance and risk modeling, and education technology, while remaining open to other domains where rigorous analysis and clear communication can support better decisions.
